@@ -1,0 +1,32 @@
+[
+  {
+    "id": "p1-1",
+    "content": "[Phase1-1.1] Initialize Next.js project with dependencies and global tools",
+    "status": "completed"
+  },
+  {
+    "id": "p1-2",
+    "content": "[Phase1-1.2] Create database schema with Drizzle (users, user_progress, unlocks, missions)",
+    "status": "completed"
+  },
+  {
+    "id": "p1-3",
+    "content": "[Phase1-1.3] Setup Turso local dev and push schema",
+    "status": "completed"
+  },
+  {
+    "id": "p1-4",
+    "content": "[Phase1-1.4] Configure Better Auth with Email OTP and Resend",
+    "status": "completed"
+  },
+  {
+    "id": "p1-5",
+    "content": "[Phase1-1.5] Create auth pages and test OTP flow locally",
+    "status": "completed"
+  },
+  {
+    "id": "p1-6",
+    "content": "[Phase1-1.6] Create start.sh script and verify setup at localhost:8888",
+    "status": "completed"
+  }
+]
